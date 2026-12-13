@@ -1,0 +1,194 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font:
+    14px "Segoe UI",
+    sans-serif;
+  color: #202337;
+  --border: 1px solid #e1e2ed;
+}
+header,
+nav,
+button,
+label,
+strong,
+.field,
+main {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+header {
+  height: 64px;
+  padding: 0 18px;
+  border-bottom: var(--border);
+}
+b {
+  font-size: 18px;
+  letter-spacing: -0.7px;
+  margin-right: 15px;
+}
+button,
+label {
+  border: var(--border);
+  border-radius: 7px;
+  background: white;
+  color: #444761;
+  padding: 9px;
+  cursor: pointer;
+  font-weight: 600;
+}
+button:hover {
+  background: #efedff;
+}
+button:disabled {
+  opacity: 0.45;
+}
+button svg,
+label svg {
+  height: 15px;
+  width: 15px;
+}
+label {
+  margin: 0 auto;
+  background: #f7f8fc;
+}
+input {
+  background: none;
+  border: none;
+  width: 16vw;
+}
+main {
+  height: calc(100dvh - 64px);
+  align-items: stretch;
+  gap: 0;
+}
+aside {
+  display: flex;
+  flex-direction: column;
+  width: clamp(310px, 28%, 460px);
+  border-right: var(--border);
+  background: white;
+}
+nav {
+  padding: 14px;
+  font-weight: 600;
+}
+nav button:first-of-type {
+  margin-left: auto;
+}
+nav:last-child {
+  border-top: var(--border);
+  justify-content: space-between;
+}
+nav:last-child button:first-child {
+  margin: 0;
+}
+.primary,
+.primary:hover {
+  background: #6152d9;
+  color: white;
+  padding: 11px 16px;
+}
+textarea {
+  resize: none;
+  flex: 1;
+  border: none;
+  border-top: var(--border);
+  background: #fdfdff;
+  color: #453d83;
+  font:
+    13px/1.72 Consolas,
+    monospace;
+  padding: 17px;
+  tab-size: 2;
+}
+p {
+  color: #ab2c40;
+  padding: 0 15px;
+  overflow-wrap: anywhere;
+}
+section {
+  position: relative;
+  flex: 1;
+  background: #f6f7fc;
+}
+output {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 8px 12px;
+  background: white;
+  border: var(--border);
+  border-radius: 18px;
+  font-size: 12px;
+  pointer-events: none;
+}
+.entity {
+  width: 222px;
+  border: 1px solid #d8dae6;
+  background: white;
+  border-radius: 11px;
+  box-shadow: 0 5px 13px #2b23540d;
+}
+.selected .entity {
+  outline: 2px solid #897de3;
+}
+strong {
+  height: 40px;
+  padding: 0 12px;
+  border-radius: 10px 10px 0 0;
+  overflow: hidden;
+}
+.field {
+  position: relative;
+  height: 30px;
+  padding: 0 12px;
+  font-size: 13px;
+}
+.field span:first-of-type {
+  min-width: 13px;
+}
+.field span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.field small {
+  margin-left: auto;
+  font: 11px Consolas;
+  color: #747990;
+}
+.field .react-flow__handle {
+  width: 6px;
+  height: 6px;
+  background: #aca9d5;
+}
+.react-flow__controls button {
+  border-radius: 0;
+}
+@media (max-width: 780px) {
+  aside {
+    position: absolute;
+    z-index: 6;
+    height: calc(100dvh - 64px);
+    width: min(380px, 100%);
+  }
+  label,
+  header span,
+  header > svg {
+    display: none;
+  }
+  header {
+    gap: 4px;
+    padding: 6px;
+  }
+  b {
+    font-size: 15px;
+    margin-right: auto;
+  }
+  header button {
+    padding: 6px;
+  }
+}
